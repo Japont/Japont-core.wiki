@@ -6,6 +6,8 @@ Welcome to the japont wiki!
   - herokuも普通のサーバもどちらでも動くように
   - 花園明朝を入れておきたい
   - mplus系のフォントも減らしていたので戻す
+- [ ] Windowsでの表示が汚い
+  - CSSでアンチエイリアスっぽいことをしてみる
 - [ ] キャッシュ機能を作ってみる
   - localStorageに保存してみる
   - localStorageは削除されないので，sessionStorageを使ってみるか
