@@ -1,6 +1,8 @@
 Welcome to the japont wiki!
 
 ## リスト
+- [ ] IEで動いていない，firefoxでちょっとおかしい
+  - 直したい
 - [ ] Dockerfileの作成
 - [ ] もうherokuだけは諦めるので，フォントの拡充
   - herokuも普通のサーバもどちらでも動くように
